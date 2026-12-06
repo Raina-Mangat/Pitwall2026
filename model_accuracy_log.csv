@@ -1,22 +1,22 @@
 Race,Round,Year,PredictedWinner,ActualWinner,WinnerCorrect,PodiumOverlap,PredictedPodium,ActualPodium
 São Paulo Grand Prix,20,2026,ANT,NOR,False,1,"{'ANT', 'NOR', 'RUS'}","{'VER', 'NOR', 'HAD'}"
 Qatar Grand Prix,22,2026,ANT,ANT,True,2,"{'ANT', 'RUS', 'NOR'}","{'ANT', 'RUS', 'PIA'}"
-Australian Grand Prix,1,2026,ANT,RUS,False,2,"{'LEC', 'PIA', 'ANT'}","{'LEC', 'RUS', 'ANT'}"
-Chinese Grand Prix,2,2026,ANT,ANT,True,2,"{'RUS', 'PIA', 'ANT'}","{'RUS', 'HAM', 'ANT'}"
-Japanese Grand Prix,3,2026,ANT,ANT,True,2,"{'RUS', 'PIA', 'ANT'}","{'LEC', 'PIA', 'ANT'}"
-Miami Grand Prix,4,2026,ANT,ANT,True,1,"{'VER', 'LEC', 'ANT'}","{'NOR', 'PIA', 'ANT'}"
-Canadian Grand Prix,5,2026,ANT,ANT,True,1,"{'RUS', 'PIA', 'ANT'}","{'VER', 'HAM', 'ANT'}"
-Monaco Grand Prix,6,2026,ANT,ANT,True,2,"{'VER', 'HAM', 'ANT'}","{'HAD', 'HAM', 'ANT'}"
-Barcelona Grand Prix,7,2026,ANT,HAM,False,1,"{'VER', 'RUS', 'ANT'}","{'RUS', 'NOR', 'HAM'}"
+Australian Grand Prix,1,2026,ANT,RUS,False,2,"{'LEC', 'ANT', 'PIA'}","{'LEC', 'RUS', 'ANT'}"
+Chinese Grand Prix,2,2026,ANT,ANT,True,2,"{'RUS', 'ANT', 'PIA'}","{'RUS', 'ANT', 'HAM'}"
+Japanese Grand Prix,3,2026,ANT,ANT,True,2,"{'RUS', 'ANT', 'PIA'}","{'LEC', 'ANT', 'PIA'}"
+Miami Grand Prix,4,2026,ANT,ANT,True,1,"{'LEC', 'ANT', 'VER'}","{'NOR', 'ANT', 'PIA'}"
+Canadian Grand Prix,5,2026,ANT,ANT,True,1,"{'RUS', 'ANT', 'PIA'}","{'VER', 'ANT', 'HAM'}"
+Monaco Grand Prix,6,2026,ANT,ANT,True,2,"{'HAM', 'ANT', 'VER'}","{'HAD', 'ANT', 'HAM'}"
+Barcelona Grand Prix,7,2026,ANT,HAM,False,1,"{'RUS', 'ANT', 'VER'}","{'RUS', 'NOR', 'HAM'}"
 Austrian Grand Prix,8,2026,RUS,RUS,True,2,"{'LEC', 'RUS', 'ANT'}","{'RUS', 'ANT', 'VER'}"
-British Grand Prix,9,2026,ANT,LEC,False,1,"{'VER', 'LEC', 'ANT'}","{'LEC', 'RUS', 'HAM'}"
-Belgian Grand Prix,10,2026,ANT,ANT,True,2,"{'VER', 'RUS', 'ANT'}","{'VER', 'LEC', 'ANT'}"
-Hungarian Grand Prix,11,2026,ANT,NOR,False,2,"{'LEC', 'NOR', 'ANT'}","{'NOR', 'VER', 'ANT'}"
-Dutch Grand Prix,12,2026,ANT,NOR,False,2,"{'NOR', 'PIA', 'ANT'}","{'RUS', 'NOR', 'ANT'}"
-Italian Grand Prix,13,2026,RUS,ANT,False,2,"{'RUS', 'ANT', 'PIA'}","{'VER', 'RUS', 'ANT'}"
-Spanish Grand Prix,14,2026,ANT,ANT,True,3,"{'VER', 'NOR', 'ANT'}","{'VER', 'NOR', 'ANT'}"
-Azerbaijan Grand Prix,15,2026,LEC,RUS,False,1,"{'LEC', 'RUS', 'PIA'}","{'RUS', 'HAD', 'VER'}"
-Bahrain Grand Prix,16,2026,ANT,VER,False,2,"{'VER', 'HAD', 'ANT'}","{'ANT', 'HAM', 'VER'}"
-Singapore Grand Prix,17,2026,ANT,VER,False,3,"{'LEC', 'VER', 'ANT'}","{'LEC', 'ANT', 'VER'}"
-United States Grand Prix,18,2026,ANT,ANT,True,2,"{'LEC', 'HAD', 'ANT'}","{'VER', 'LEC', 'ANT'}"
-Mexico City Grand Prix,19,2026,RUS,VER,False,1,"{'LEC', 'RUS', 'ANT'}","{'ANT', 'HAM', 'VER'}"
+British Grand Prix,9,2026,ANT,LEC,False,1,"{'LEC', 'ANT', 'VER'}","{'LEC', 'RUS', 'HAM'}"
+Belgian Grand Prix,10,2026,ANT,Unknown,False,0,"{'RUS', 'ANT', 'VER'}",set()
+Hungarian Grand Prix,11,2026,ANT,Unknown,False,0,"{'LEC', 'NOR', 'ANT'}",set()
+Dutch Grand Prix,12,2026,ANT,Unknown,False,0,"{'NOR', 'ANT', 'PIA'}",set()
+Italian Grand Prix,13,2026,RUS,Unknown,False,0,"{'RUS', 'ANT', 'PIA'}",set()
+Spanish Grand Prix,14,2026,ANT,ANT,True,3,"{'NOR', 'ANT', 'VER'}","{'NOR', 'ANT', 'VER'}"
+Azerbaijan Grand Prix,15,2026,LEC,Unknown,False,0,"{'LEC', 'RUS', 'PIA'}",set()
+Bahrain Grand Prix,16,2026,ANT,VER,False,1,"{'RUS', 'ANT', 'PIA'}","{'HAM', 'ANT', 'VER'}"
+Singapore Grand Prix,17,2026,ANT,VER,False,3,"{'LEC', 'ANT', 'VER'}","{'LEC', 'ANT', 'VER'}"
+United States Grand Prix,18,2026,ANT,ANT,True,2,"{'HAD', 'LEC', 'ANT'}","{'LEC', 'ANT', 'VER'}"
+Mexico City Grand Prix,19,2026,RUS,Unknown,False,0,"{'LEC', 'RUS', 'ANT'}",set()
